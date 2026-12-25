@@ -51,6 +51,10 @@ if(NINTENDO_WII)
   include(platforms/wii)
 endif()
 
+if(WIIU)
+  include(platforms/wiiu)
+endif()
+
 if(NINTENDO_3DS)
   include(platforms/n3ds)
 endif()
